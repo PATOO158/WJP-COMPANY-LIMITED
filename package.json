@@ -1,0 +1,20 @@
+{
+  "name": "project-work",
+  "version": "1.0.0",
+  "main": "express.js",
+  
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+    
+  },
+  "author": "PATRICK LAMPTEY",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "body-parser": "^2.2.1",
+    "express": "^5.1.0",
+    "mongodb": "^7.0.0",
+    "nodemailer": "^7.0.10",
+    "nodemon": "^3.1.11"
+  }
+}
